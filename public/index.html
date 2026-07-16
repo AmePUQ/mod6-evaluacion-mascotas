@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Mascotas</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main>
+    <h1>Registro Civil de Mascotas</h1>
+
+    <section>
+      <h2>Registrar mascota</h2>
+
+      <form id="formularioMascota">
+        <label for="nombre">Nombre de la mascota</label>
+        <input type="text" id="nombre" required>
+
+        <label for="rut">RUT del dueño</label>
+        <input type="text" id="rut" required>
+
+        <button type="submit">Registrar mascota</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Consultar mascotas</h2>
+
+      <button id="botonMostrarTodas">Mostrar todas</button>
+
+      <div>
+        <input
+          type="text"
+          id="buscarNombre"
+          placeholder="Nombre de la mascota"
+        >
+        <button id="botonBuscarNombre">Buscar por nombre</button>
+      </div>
+
+      <div>
+        <input
+          type="text"
+          id="buscarRut"
+          placeholder="RUT del dueño"
+        >
+        <button id="botonBuscarRut">Buscar por RUT</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Eliminar mascotas</h2>
+
+      <div>
+        <input
+          type="text"
+          id="eliminarNombre"
+          placeholder="Nombre de la mascota"
+        >
+        <button id="botonEliminarNombre">Eliminar por nombre</button>
+      </div>
+
+      <div>
+        <input
+          type="text"
+          id="eliminarRut"
+          placeholder="RUT del dueño"
+        >
+        <button id="botonEliminarRut">Eliminar por RUT</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Resultados</h2>
+      <p id="mensaje"></p>
+      <div id="resultados"></div>
+    </section>
+  </main>
+</body>
+</html>
